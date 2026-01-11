@@ -3,92 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BreatheOn</title>
+    <title>Breathe-On</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="color-picker-tool">
-        <label for="bg-color-picker">Background Color:</label>
-        <input type="color" id="bg-color-picker" value="#f0f0f0">
-
-        <label for="gradient-style-selector">Background Style:</label>
-        <select id="gradient-style-selector">
-            <option value="solid">Solid Color</option>
-            <option value="gradient-blue-purple">Blue-Purple Gradient</option>
-            <option value="gradient-green-teal">Green-Teal Gradient</option>
-        </select>
-
-        <hr style="width: 100%; border: 0; border-top: 1px solid #eee; margin: 15px 0;">
-
-        <label for="header-bg-color-picker">Header Background Color:</label>
-        <input type="color" id="header-bg-color-picker" value="#ffffff">
-
-        <label for="header-gradient-style-selector">Header Background Style:</label>
-        <select id="header-gradient-style-selector">
-            <option value="solid">Solid Color</option>
-            <option value="header-gradient-blue-purple">Blue-Purple Gradient</option>
-            <option value="header-gradient-green-teal">Green-Teal Gradient</option>
-        </select>
-    </div>
-
-    <div id="text-customization-tool">
-        <h3>Text Customization</h3>
-        <button id="save-text-changes-btn">Save Changes</button>
-        <label for="text-color-picker">Text Color:</label>
-        <input type="color" id="text-color-picker" value="#343a40">
-
-        <label for="font-size-selector">Font Size:</label>
-        <select id="font-size-selector">
-            <option value="default">Default</option>
-            <option value="small">Small</option>
-            <option value="medium">Medium</option>
-            <option value="large">Large</option>
-            <option value="x-large">X-Large</option>
-        </select>
-
-        <label for="font-style-selector">Font Family:</label>
-        <select id="font-style-selector">
-            <option value="default">Default (Montserrat/Open Sans)</option>
-            <option value="serif">Serif (Playfair Display)</option>
-            <option value="monospace">Monospace (Roboto Mono)</option>
-        </select>
-
-        <div class="text-style-buttons">
-            <button id="bold-btn">B</button>
-            <button id="italic-btn">I</button>
-            <button id="underline-btn">U</button>
-        </div>
-
-        <div class="text-align-buttons">
-            <button id="align-left-btn">&#8592;</button> <!-- Left Arrow -->
-            <button id="align-center-btn">&#8597;</button> <!-- Up-Down Arrow (representing center) -->
-            <button id="align-right-btn">&#8594;</button> <!-- Right Arrow -->
-            <button id="align-justify-btn">&#8801;</button> <!-- Three horizontal lines (representing justify) -->
-        </div>
-    </div>
-
-    <div id="clipart-tool" style="display: none;"> <!-- Hidden by default for non-developers -->
-        <h3>Clipart Manager (Developer Only)</h3>
-        <label for="clipart-url">Paste Image URL:</label>
-        <input type="text" id="clipart-url" placeholder="https://example.com/image.png">
-        <button id="add-clipart-btn">Add Clipart</button>
-
-        <div id="clipart-list">
-            <!-- Clipart items will be added here dynamically -->
-        </div>
-    </div>
-
     <header>
         <nav>
             <div class="logo-area">
-                <a href="index.html" class="logo">BreatheOn</a>
+                <a href="index.html" class="logo">Breathe-On</a>
             </div>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="get-involved.html">Get Involved</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="#" class="donate-button">Donate</a></li>
+                <li><a href="https://gofund.me/f5e22c11f" class="donate-button" target="_blank" rel="noopener noreferrer">Donate</a></li>
             </ul>
         </nav>
     </header>
@@ -96,57 +25,45 @@
     <main>
         <section id="hero-new" class="hero-section">
             <div class="hero-content">
-                <h1 class="editable-text" contenteditable="true" id="hero-title">BreatheOn</h1>
-                <p class="editable-text" contenteditable="true" id="hero-subtitle">Empowering children with sleep apnea to breathe easy and thrive.</p>
+                <h1>Breathe-On</h1>
+                <p>Empowering children with sleep apnea to breathe easy and thrive.</p>
                 <button class="hero-cta">See Our Impact</button>
             </div>
-            <div class="hero-image-container image-replacement-tool" id="hero-image">
-                <!-- Placeholder for Hero Image -->
-                <input type="file" accept="image/*" class="image-input">
-                <span class="replace-image-text">Click to add image</span>
+            <div class="hero-image-container" style="background-image: url('https://images.unsplash.com/photo-1576091160550-112173f7f869?w=800&h=600&fit=crop'); background-size: cover; background-position: center;">
             </div>
         </section>
 
         <section id="our-story" class="content-section-new">
             <div class="story-content">
-                <h2 class="editable-text" contenteditable="true" id="our-story-title">Our Story</h2>
-                <p class="editable-text" contenteditable="true" id="our-story-paragraph-1">Founded by high school students, BreatheOn is a non-profit dedicated to raising awareness and providing support for children affected by sleep apnea. We believe in harnessing education and community engagement to foster early diagnosis, improve treatment access, and enhance the quality of life for young patients and their families.</p>
-                <p class="editable-text" contenteditable="true" id="our-story-paragraph-2">Through our initiatives, we strive to create a world where every child can "breathe easy" and reach their full potential, free from the challenges of sleep apnea.</p>
+                <h2>Our Story</h2>
+                <p>Founded by high school students, Breathe-On is a non-profit dedicated to raising awareness and providing support for children affected by sleep apnea. We believe in harnessing education and community engagement to foster early diagnosis, improve treatment access, and enhance the quality of life for young patients and their families.</p>
+                <p>Through our initiatives, we strive to create a world where every child can "breathe easy" and reach their full potential, free from the challenges of sleep apnea.</p>
             </div>
         </section>
 
         <section id="main-calls-to-action" class="content-section-new">
             <div class="cta-cards-grid">
                 <div class="cta-card">
-                    <div class="cta-image-placeholder image-replacement-tool" id="cta-about-image">
-                        <!-- Image for About -->
-                        <input type="file" accept="image/*" class="image-input">
-                        <span class="replace-image-text">Click to add image</span>
+                    <div class="cta-image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=400&fit=crop'); background-size: cover; background-position: center;">
                     </div>
-                    <h3 class="editable-text" contenteditable="true" id="cta-about-title">About Us</h3>
-                    <p class="editable-text" contenteditable="true" id="cta-about-paragraph">Learn more about BreatheOn, our mission, and the dedicated team behind our cause.</p>
+                    <h3>About Us</h3>
+                    <p>Learn more about Breathe-On, our mission, and the dedicated team behind our cause.</p>
                     <a href="about.html" class="cta-button">Learn More →</a>
                 </div>
 
                 <div class="cta-card">
-                    <div class="cta-image-placeholder image-replacement-tool" id="cta-get-involved-image">
-                        <!-- Image for Get Involved -->
-                        <input type="file" accept="image/*" class="image-input">
-                        <span class="replace-image-text">Click to add image</span>
+                    <div class="cta-image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1606395614174-d82a7704a1f6?w=500&h=400&fit=crop'); background-size: cover; background-position: center;">
                     </div>
-                    <h3 class="editable-text" contenteditable="true" id="cta-get-involved-title">Get Involved</h3>
-                    <p class="editable-text" contenteditable="true" id="cta-get-involved-paragraph">Ready to make a difference? Explore opportunities to volunteer, partner, or start an initiative.</p>
+                    <h3>Get Involved</h3>
+                    <p>Ready to make a difference? Explore opportunities to volunteer, partner, or start an initiative.</p>
                     <a href="get-involved.html" class="cta-button">Get Involved →</a>
                 </div>
 
                 <div class="cta-card">
-                    <div class="cta-image-placeholder image-replacement-tool" id="cta-support-image">
-                        <!-- Image for Support Us -->
-                        <input type="file" accept="image/*" class="image-input">
-                        <span class="replace-image-text">Click to add image</span>
+                    <div class="cta-image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=500&h=400&fit=crop'); background-size: cover; background-position: center;">
                     </div>
-                    <h3 class="editable-text" contenteditable="true" id="cta-support-title">Support Us</h3>
-                    <p class="editable-text" contenteditable="true" id="cta-support-paragraph">Help us continue our vital work. Your generous contribution empowers our programs and outreach.</p>
+                    <h3>Support Us</h3>
+                    <p>Help us continue our vital work. Your generous contribution empowers our programs and outreach.</p>
                     <a href="#" class="cta-button">Donate Now →</a>
                 </div>
             </div>
@@ -156,10 +73,24 @@
 
     <footer>
         <div class="footer-content">
-            <p>&copy; 2025 BreatheOn. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
+            <div class="footer-left">
+                <p>&copy; 2025 Breathe-On. All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/breatheon.2029/" target="_blank" rel="noopener noreferrer" class="insta-button footer-insta" aria-label="Follow Breathe-On on Instagram">
+                        <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle; margin-right:8px;">
+                            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 7.75a4.25 4.25 0 1 0 0 8.5 4.25 4.25 0 0 0 0-8.5z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17.5 6.5h.01" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                </div>
             </div>
         </div>
     </footer>

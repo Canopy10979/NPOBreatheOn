@@ -3,91 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us & Mission - BreatheOn</title>
+    <title>About Us & Mission - Breathe-On</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="color-picker-tool">
-        <label for="bg-color-picker">Background Color:</label>
-        <input type="color" id="bg-color-picker" value="#f0f0f0">
-
-        <label for="gradient-style-selector">Background Style:</label>
-        <select id="gradient-style-selector">
-            <option value="solid">Solid Color</option>
-            <option value="gradient-blue-purple">Blue-Purple Gradient</option>
-            <option value="gradient-green-teal">Green-Teal Gradient</option>
-        </select>
-
-        <hr style="width: 100%; border: 0; border-top: 1px solid #eee; margin: 15px 0;">
-
-        <label for="header-bg-color-picker">Header Background Color:</label>
-        <input type="color" id="header-bg-color-picker" value="#ffffff">
-
-        <label for="header-gradient-style-selector">Header Background Style:</label>
-        <select id="header-gradient-style-selector">
-            <option value="solid">Solid Color</option>
-            <option value="header-gradient-blue-purple">Blue-Purple Gradient</option>
-            <option value="header-gradient-green-teal">Green-Teal Gradient</option>
-        </select>
-    </div>
-
-    <div id="text-customization-tool"> <!-- Removed style="display: none;" -->
-        <h3>Text Customization</h3> <button id="save-text-changes-btn">Save Changes</button>
-        <label for="text-color-picker">Text Color:</label>
-        <input type="color" id="text-color-picker" value="#343a40">
-
-        <label for="font-size-selector">Font Size:</label>
-        <select id="font-size-selector">
-            <option value="default">Default</option>
-            <option value="small">Small</option>
-            <option value="medium">Medium</option>
-            <option value="large">Large</option>
-            <option value="x-large">X-Large</option>
-        </select>
-
-        <label for="font-style-selector">Font Family:</label>
-        <select id="font-style-selector">
-            <option value="default">Default (Montserrat/Open Sans)</option>
-            <option value="serif">Serif (Playfair Display)</option>
-            <option value="monospace">Monospace (Roboto Mono)</option>
-        </select>
-
-        <div class="text-style-buttons">
-            <button id="bold-btn">B</button>
-            <button id="italic-btn">I</button>
-            <button id="underline-btn">U</button>
-        </div>
-
-        <div class="text-align-buttons">
-            <button id="align-left-btn">&#8592;</button>
-            <button id="align-center-btn">&#8597;</button>
-            <button id="align-right-btn">&#8594;</button>
-            <button id="align-justify-btn">&#8801;</button>
-        </div>
-
-    </div>
-
-    <div id="clipart-tool" style="display: none;"> <!-- Still hidden by default for non-developers -->
-        <h3>Clipart Manager (Developer Only)</h3>
-        <label for="clipart-url">Paste Image URL:</label>
-        <input type="text" id="clipart-url" placeholder="https://example.com/image.png">
-        <button id="add-clipart-btn">Add Clipart</button>
-
-        <div id="clipart-list">
-            <!-- Clipart items will be added here dynamically -->
-        </div>
-    </div>
     <header>
         <nav>
             <div class="logo-area">
-                <a href="index.html" class="logo">BreatheOn</a>
+                <a href="index.html" class="logo">Breathe-On</a>
             </div>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="get-involved.html">Get Involved</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="#" class="donate-button">Donate</a></li>
+                <li><a href="https://gofund.me/f5e22c11f" class="donate-button" target="_blank" rel="noopener noreferrer">Donate</a></li>
             </ul>
         </nav>
     </header>
@@ -95,34 +25,54 @@
     <main>
         <section id="my-story-section">
             <details class="dropdown-section">
-                <summary><h2 class="editable-text" contenteditable="true" id="my-story-title">My Story</h2></summary>
+                <summary><h2>My Story</h2></summary>
                 <div class="dropdown-content banner-transition soft-blue-bg">
-                    <p class="editable-text" contenteditable="true" id="my-story-paragraph">Greetings, my name is Rishi Jasuja, and I am currently a freshman in high school dedicated to promoting awareness and enacting change in the field of sleep apnea. My commitment to this cause began well before I established this nonprofit organization. It originated with over six sleep studies that I underwent from a young age, each involving uncomfortable wires, cumbersome equipment, and long, sleepless nights in clinical environments. This necessity for my health transformed into a transformative realization regarding how the systems intended to assist can often fall short. The process was not merely inconvenient; it was overwhelming and isolating, particularly for someone of my age.</p>
+                    <p>Greetings, my name is Rishi Jasuja, and I am currently a freshman in high school dedicated to promoting awareness and enacting change in the field of sleep apnea. My commitment to this cause began well before I established this nonprofit organization. It originated with over six sleep studies that I underwent from a young age, each involving uncomfortable wires, cumbersome equipment, and long, sleepless nights in clinical environments. This necessity for my health transformed into a transformative realization regarding how the systems intended to assist can often fall short. The process was not merely inconvenient; it was overwhelming and isolating, particularly for someone of my age.</p>
                 </div>
             </details>
         </section>
 
         <section id="sleep-study-reforms-section">
             <details class="dropdown-section">
-                <summary><h2 class="editable-text" contenteditable="true" id="sleep-study-reforms-title">Sleep Study Reforms</h2></summary>
+                <summary><h2>Sleep Study Reforms</h2></summary>
                 <div class="dropdown-content banner-transition soft-blue-bg">
-                    <p class="editable-text" contenteditable="true" id="sleep-study-reforms-paragraph">Throughout my challenges, I discovered that many individuals, especially young children, experience similar discomfort, anxiety, and confusion when confronting sleep apnea and its treatments. I was determined to ensure that no one would have to endure the same feelings I encountered. Inspired by this experience, I initiated this nonprofit as a platform to not only promote awareness of obstructive sleep apnea but also to advocate for improvements in the research and treatment methods associated with it. I hold the belief that everyone, particularly those who are most vulnerable, deserves a level of care and comfort that is customized to their specific needs rather than adhering solely to systemic norms.</p>
+                    <p>Throughout my challenges, I discovered that many individuals, especially young children, experience similar discomfort, anxiety, and confusion when confronting sleep apnea and its treatments. I was determined to ensure that no one would have to endure the same feelings I encountered. Inspired by this experience, I initiated this nonprofit as a platform to not only promote awareness of obstructive sleep apnea but also to advocate for improvements in the research and treatment methods associated with it. I hold the belief that everyone, particularly those who are most vulnerable, deserves a level of care and comfort that is customized to their specific needs rather than adhering solely to systemic norms.</p>
                 </div>
             </details>
         </section>
 
         <section id="nasal-cannula-redesign-section">
             <details class="dropdown-section">
-                <summary><h2 class="editable-text" contenteditable="true" id="nasal-cannula-redesign-title">Nasal Cannula: Redesign</h2></summary>
+                <summary><h2>Nasal Cannula: Redesign</h2></summary>
                 <div class="dropdown-content banner-transition soft-blue-bg">
-                    <p class="editable-text" contenteditable="true" id="nasal-cannula-redesign-paragraph">In the treatment of sleep apnea, the nasal cannula is frequently utilized as an essential apparatus that ensures continuous airflow to maintain openness in the airways. Nevertheless, the comfort level attributed to these devices is often inadequate due to their design flaws. Users can attest that the nasal probes frequently cause irritation, and the accompanying plastic tubing can become unwieldy, particularly during sleep. There is a necessity to reconsider and redesign the nasal cannula with an emphasis on user comfort, simplicity in operation, and a more suitable fit for varying ages and facial anatomies. Below are several suggestions aimed at improving the design: Soft, Flexible Materials: It is crucial for the nasal probes to be constructed from softer and more adaptable materials that do not irritate the skin or induce discomfort. Implementing more breathable materials would help alleviate skin irritation or redness that can arise from extended wear. Customizable Fit: The cannula ought to accommodate a broader array of facial shapes and sizes. Many existing models lack sufficient adjustability, resulting in poor fitting or air leaks. Incorporating adjustable straps and a customizable nosepiece may contribute to a superior seal and enhanced comfort for diverse users. Wireless Functionality: Eliminating wires in sleep studies should extend to cannula usage as well. Implementing wireless airflow sensors capable of monitoring breathing patterns and appropriately adjusting airflow would significantly improve user comfort. This advancement would prevent issues related to tangling tubes during sleep and alleviate movement restrictions. Lightweight, Streamlined Design: The overall design should be more streamlined and less bulky. Current versions can often feel cumbersome or intrusive, especially for younger users. A lightweight nasal cannula would be considerably easier to wear for prolonged durations and more tolerable for younger patients who are particularly sensitive to discomfort. By refining the design of the nasal cannula and its associated probes, we stand to enhance the overall experience for all users, creating a more comfortable and manageable environment for obtaining the therapy necessary to facilitate easier breathing and improved sleep quality.</p>
+                    <p>In the treatment of sleep apnea, the nasal cannula is frequently utilized as an essential apparatus that ensures continuous airflow to maintain openness in the airways. Nevertheless, the comfort level attributed to these devices is often inadequate due to their design flaws. Users can attest that the nasal probes frequently cause irritation, and the accompanying plastic tubing can become unwieldy, particularly during sleep. There is a necessity to reconsider and redesign the nasal cannula with an emphasis on user comfort, simplicity in operation, and a more suitable fit for varying ages and facial anatomies. Below are several suggestions aimed at improving the design: Soft, Flexible Materials: It is crucial for the nasal probes to be constructed from softer and more adaptable materials that do not irritate the skin or induce discomfort. Implementing more breathable materials would help alleviate skin irritation or redness that can arise from extended wear. Customizable Fit: The cannula ought to accommodate a broader array of facial shapes and sizes. Many existing models lack sufficient adjustability, resulting in poor fitting or air leaks. Incorporating adjustable straps and a customizable nosepiece may contribute to a superior seal and enhanced comfort for diverse users. Wireless Functionality: Eliminating wires in sleep studies should extend to cannula usage as well. Implementing wireless airflow sensors capable of monitoring breathing patterns and appropriately adjusting airflow would significantly improve user comfort. This advancement would prevent issues related to tangling tubes during sleep and alleviate movement restrictions. Lightweight, Streamlined Design: The overall design should be more streamlined and less bulky. Current versions can often feel cumbersome or intrusive, especially for younger users. A lightweight nasal cannula would be considerably easier to wear for prolonged durations and more tolerable for younger patients who are particularly sensitive to discomfort. By refining the design of the nasal cannula and its associated probes, we stand to enhance the overall experience for all users, creating a more comfortable and manageable environment for obtaining the therapy necessary to facilitate easier breathing and improved sleep quality.</p>
                 </div>
             </details>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 BreatheOn. All rights reserved.</p>
+        <div class="footer-content">
+            <div class="footer-left">
+                <p>&copy; 2025 Breathe-On. All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/breatheon.2029/" target="_blank" rel="noopener noreferrer" class="insta-button footer-insta" aria-label="Follow Breathe-On on Instagram">
+                        <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle; margin-right:8px;">
+                            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 7.75a4.25 4.25 0 1 0 0 8.5 4.25 4.25 0 0 0 0-8.5z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M17.5 6.5h.01" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
     </footer>
     <script src="script.js"></script>
 </body>

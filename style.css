@@ -1,7 +1,5 @@
-/* Google Fonts - Open Sans for body, Montserrat for headings */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap');
+/* Google Fonts - Merriweather for all text */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&display=swap');
 
 :root {
     --primary-blue: #007bff; /* A vibrant blue, similar to projectcsgirls */
@@ -15,14 +13,14 @@
     --gradient-start-color: #007bff; /* Default start color for gradients */
     --gradient-end-color: #6f42c1;   /* Default end color for gradients (purple) */
 
-    --header-background-color: var(--white-text); /* Header solid background */
+    --header-background-color: #ff8c00; /* Header solid background - orange */
     --header-gradient-start-color: #007bff; /* Header gradient start color */
     --header-gradient-end-color: #6f42c1;   /* Default end for header gradients */
 
-    --font-family-default-heading: 'Montserrat', sans-serif;
-    --font-family-default-body: 'Open Sans', sans-serif;
-    --font-family-serif: 'Playfair Display', serif;
-    --font-family-monospace: 'Roboto Mono', monospace;
+    --font-family-default-heading: 'Merriweather', serif;
+    --font-family-default-body: 'Merriweather', serif;
+    --font-family-serif: 'Merriweather', serif;
+    --font-family-monospace: 'Merriweather', serif;
 
     --global-font-family-heading: var(--font-family-default-heading);
     --global-font-family-body: var(--font-family-default-body);
@@ -33,7 +31,8 @@ body {
     font-family: var(--global-font-family-body);
     color: var(--dark-gray-text);
     line-height: 1.6;
-    background-color: var(--page-background-color);
+    background: linear-gradient(180deg, #b8b8b8 0%, #6b6b6b 100%);
+    background-attachment: fixed;
     display: flex; /* Enable flex container */
     flex-direction: column; /* Stack children vertically */
     min-height: 100vh; /* Make body at least viewport height */
@@ -114,6 +113,46 @@ main {
     background-color: #e0f2f7; /* A soft, light blue */
 }
 
+/* Click-to-edit helper styles */
+.editable-hover {
+    cursor: text; /* Indicate text is editable on hover */
+}
+
+.editing {
+    outline: 2px dashed rgba(52,58,64,0.35);
+    background: rgba(255,255,255,0.02);
+    padding: 0.08rem; /* Small padding so outline doesn't overlap text */
+}
+
+.editing:focus {
+    outline-color: rgba(52,58,64,0.6);
+}
+
+/* Edit lock toggle styles */
+.edit-lock-toggle {
+    background: transparent;
+    border: 1px solid rgba(0,0,0,0.08);
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.edit-lock-toggle[aria-pressed="true"], .edit-lock-toggle.active {
+    background: var(--dark-gray-text);
+    color: var(--white-text);
+    border-color: rgba(0,0,0,0.2);
+}
+
+body.edit-locked .editable-hover {
+    cursor: default;
+    opacity: 0.95;
+}
+
+body.edit-locked .editable-hover:hover {
+    text-decoration: none;
+}
+
 /* Banner transition effect (fading in) */
 .banner-transition {
     opacity: 0;
@@ -124,6 +163,35 @@ main {
 .dropdown-section[open] .banner-transition {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* Socials section and Instagram button */
+.socials-section {
+    padding: 1rem 0;
+}
+
+.socials-section .socials-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.socials-section .insta-button {
+    display: inline-block;
+    background: #ff2d95; /* Pink */
+    color: #fff;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.socials-section .insta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
 }
 
 /* Header and Navigation */
@@ -153,8 +221,14 @@ nav {
     font-family: var(--global-font-family-heading);
     font-size: 1.8rem;
     font-weight: 700;
+    font-style: italic;
     color: var(--primary-blue);
     text-decoration: none;
+    text-shadow:
+        0 0 10px rgba(255, 255, 255, 0.8),
+        0 0 20px rgba(255, 255, 255, 0.6),
+        0 0 30px rgba(255, 255, 255, 0.4),
+        2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 nav ul {
@@ -193,6 +267,55 @@ nav ul li a:hover {
 
 .donate-button:hover {
     background-color: var(--secondary-blue);
+}
+
+/* Footer styles */
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.25rem 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-left p {
+    margin: 0;
+    color: var(--dark-gray-text);
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-links a {
+    margin-left: 0.75rem;
+    color: var(--dark-gray-text);
+    text-decoration: none;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.footer-socials .footer-insta {
+    background: #ff2d95; /* Pink */
+    padding: 0.4rem 0.7rem;
+    border-radius: 6px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.footer-socials .footer-insta svg {
+    margin-right: 6px;
+}
+
+.footer-socials .footer-insta:hover {
+    transform: translateY(-2px);
 }
 
 /* Hero Section */
