@@ -96,5 +96,84 @@
         </div>
     </footer>
     <script src="script.js"></script>
+    <script>
+    // Local-only editing functionality - only enabled on localhost, NOT on breathe-on.org
+    (function() {
+        const isLocal = window.location.hostname === 'localhost' ||
+                        window.location.hostname === '127.0.0.1' ||
+                        window.location.hostname === '';
+
+        if (!isLocal) return; // Exit if on production domain
+
+        // Show edit mode indicator
+        const editBanner = document.createElement('div');
+        editBanner.style.cssText = 'position:fixed;top:0;left:50%;transform:translateX(-50%);background:#28a745;color:white;padding:8px 20px;border-radius:0 0 8px 8px;z-index:10000;font-weight:bold;';
+        editBanner.textContent = 'Edit Mode (Local Only)';
+        document.body.appendChild(editBanner);
+
+        // Make all text elements editable
+        const editableSelectors = 'main h1, main h2, main h3, main p';
+        document.querySelectorAll(editableSelectors).forEach((el, idx) => {
+            el.contentEditable = 'true';
+            el.style.cursor = 'text';
+            el.style.outline = 'none';
+
+            // Generate ID if none exists
+            if (!el.id) el.id = `editable-${el.tagName.toLowerCase()}-${idx}`;
+
+            // Load saved content
+            const saved = localStorage.getItem(`index-${el.id}`);
+            if (saved) el.innerHTML = saved;
+
+            // Save on blur
+            el.addEventListener('blur', () => {
+                localStorage.setItem(`index-${el.id}`, el.innerHTML);
+            });
+
+            // Visual feedback on focus
+            el.addEventListener('focus', () => {
+                el.style.outline = '2px dashed rgba(255,255,255,0.5)';
+            });
+            el.addEventListener('blur', () => {
+                el.style.outline = 'none';
+            });
+        });
+
+        // Make image containers clickable for replacement
+        document.querySelectorAll('.hero-image-container, .cta-image-placeholder').forEach((container, idx) => {
+            container.style.cursor = 'pointer';
+            container.title = 'Click to change image';
+
+            if (!container.id) container.id = `image-container-${idx}`;
+
+            // Load saved image
+            const savedImg = localStorage.getItem(`index-img-${container.id}`);
+            if (savedImg) container.style.backgroundImage = `url('${savedImg}')`;
+
+            // Create hidden file input
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.style.display = 'none';
+            container.appendChild(input);
+
+            container.addEventListener('click', () => input.click());
+
+            input.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (ev) => {
+                        container.style.backgroundImage = `url('${ev.target.result}')`;
+                        localStorage.setItem(`index-img-${container.id}`, ev.target.result);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        });
+
+        console.log('Edit mode enabled - changes saved to localStorage');
+    })();
+    </script>
 </body>
 </html>
