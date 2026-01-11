@@ -37,7 +37,7 @@
         <section id="our-story" class="content-section-new" style="background-color: rgba(93, 63, 122, 0.8); color: #ffffff;">
             <div class="story-content">
                 <h2 style="color: #ffffff;">Our Story</h2>
-                <p>Founded by high school students, Breathe-On is a non-profit dedicated to raising awareness and providing support for children affected by sleep apnea. We believe in harnessing education and community engagement to foster early diagnosis, improve treatment access, and enhance the quality of life for young patients and their families.</p>
+                <p>Founded by high schoolers, Breathe-On is a non-profit dedicated to raising awareness and providing support for children affected by sleep apnea. We believe in harnessing education and community engagement to foster early diagnosis, improve treatment access, and enhance the quality of life for young patients and their families.</p>
                 <p>Through our initiatives, we strive to create a world where every child can "breathe easy" and reach their full potential, free from the challenges of sleep apnea.</p>
             </div>
         </section>
@@ -48,7 +48,7 @@
                     <div class="cta-image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=400&fit=crop'); background-size: cover; background-position: center;">
                     </div>
                     <h3 style="color: #ffffff;">About Us</h3>
-                    <p>Learn more about Breathe-On, our mission, and the dedicated team behind our cause.</p>
+                    <p>Learn more about Breathe-On: our mission, our values, and the dedicated team behind our cause.</p>
                     <a href="about.html" class="cta-button">Learn More →</a>
                 </div>
 
@@ -56,7 +56,7 @@
                     <div class="cta-image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1606395614174-d82a7704a1f6?w=500&h=400&fit=crop'); background-size: cover; background-position: center;">
                     </div>
                     <h3 style="color: #ffffff;">Get Involved</h3>
-                    <p>Ready to make a difference? Explore opportunities to volunteer, partner, or start an initiative.</p>
+                    <p>Want to make a difference? Explore opportunities to volunteer with Breathe-On, start your own chapter, or collaborate with an organization to continue our vital work.</p>
                     <a href="get-involved.html" class="cta-button">Get Involved →</a>
                 </div>
 
@@ -105,10 +105,10 @@
 
         if (!isLocal) return; // Exit if on production domain
 
-        // Show edit mode indicator
+        // Show edit mode indicator with export button
         const editBanner = document.createElement('div');
-        editBanner.style.cssText = 'position:fixed;top:0;left:50%;transform:translateX(-50%);background:#28a745;color:white;padding:8px 20px;border-radius:0 0 8px 8px;z-index:10000;font-weight:bold;';
-        editBanner.textContent = 'Edit Mode (Local Only)';
+        editBanner.style.cssText = 'position:fixed;top:0;left:50%;transform:translateX(-50%);background:#28a745;color:white;padding:8px 20px;border-radius:0 0 8px 8px;z-index:10000;font-weight:bold;display:flex;gap:15px;align-items:center;';
+        editBanner.innerHTML = '<span>Edit Mode (Local Only)</span><button id="export-btn" style="background:#fff;color:#28a745;border:none;padding:5px 12px;border-radius:4px;cursor:pointer;font-weight:bold;">Export Changes</button>';
         document.body.appendChild(editBanner);
 
         // Make all text elements editable
@@ -118,19 +118,15 @@
             el.style.cursor = 'text';
             el.style.outline = 'none';
 
-            // Generate ID if none exists
             if (!el.id) el.id = `editable-${el.tagName.toLowerCase()}-${idx}`;
 
-            // Load saved content
             const saved = localStorage.getItem(`index-${el.id}`);
             if (saved) el.innerHTML = saved;
 
-            // Save on blur
             el.addEventListener('blur', () => {
                 localStorage.setItem(`index-${el.id}`, el.innerHTML);
             });
 
-            // Visual feedback on focus
             el.addEventListener('focus', () => {
                 el.style.outline = '2px dashed rgba(255,255,255,0.5)';
             });
@@ -146,11 +142,9 @@
 
             if (!container.id) container.id = `image-container-${idx}`;
 
-            // Load saved image
             const savedImg = localStorage.getItem(`index-img-${container.id}`);
             if (savedImg) container.style.backgroundImage = `url('${savedImg}')`;
 
-            // Create hidden file input
             const input = document.createElement('input');
             input.type = 'file';
             input.accept = 'image/*';
@@ -170,6 +164,11 @@
                     reader.readAsDataURL(file);
                 }
             });
+        });
+
+        // Export button - just alerts to commit and deploy
+        document.getElementById('export-btn').addEventListener('click', () => {
+            alert('Your edits are saved in localStorage. To update the live site:\n\n1. Manually update index.html with your changes\n2. Run: git add index.html && git commit -m "Update content" && deploy');
         });
 
         console.log('Edit mode enabled - changes saved to localStorage');
