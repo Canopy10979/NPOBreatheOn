@@ -13,7 +13,7 @@
     --gradient-start-color: #007bff; /* Default start color for gradients */
     --gradient-end-color: #6f42c1;   /* Default end color for gradients (purple) */
 
-    --header-background-color: #ff8c00; /* Header solid background - orange */
+    --header-background-color: #4a4a4a; /* Header solid background - gray */
     --header-gradient-start-color: #007bff; /* Header gradient start color */
     --header-gradient-end-color: #6f42c1;   /* Default end for header gradients */
 
@@ -244,7 +244,7 @@ nav ul li {
 }
 
 nav ul li a {
-    color: var(--dark-gray-text);
+    color: #ffffff;
     text-decoration: none;
     font-weight: 600;
     font-size: 1rem;
@@ -252,7 +252,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: var(--primary-blue);
+    color: #c9a8e0;
 }
 
 .donate-button {
