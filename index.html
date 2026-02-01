@@ -97,81 +97,22 @@
     </footer>
     <script src="script.js"></script>
     <script>
-    // Local-only editing functionality - only enabled on localhost, NOT on breathe-on.org
+    // Local preview toolbar - only shown on localhost
     (function() {
         const isLocal = window.location.hostname === 'localhost' ||
                         window.location.hostname === '127.0.0.1' ||
                         window.location.hostname === '';
 
-        if (!isLocal) return; // Exit if on production domain
+        if (!isLocal) return;
 
-        // Show edit mode indicator with export button
-        const editBanner = document.createElement('div');
-        editBanner.style.cssText = 'position:fixed;top:0;left:50%;transform:translateX(-50%);background:#28a745;color:white;padding:8px 20px;border-radius:0 0 8px 8px;z-index:10000;font-weight:bold;display:flex;gap:15px;align-items:center;';
-        editBanner.innerHTML = '<span>Edit Mode (Local Only)</span><button id="export-btn" style="background:#fff;color:#28a745;border:none;padding:5px 12px;border-radius:4px;cursor:pointer;font-weight:bold;">Export Changes</button>';
-        document.body.appendChild(editBanner);
+        const banner = document.createElement('div');
+        banner.style.cssText = 'position:fixed;top:0;left:50%;transform:translateX(-50%);background:#28a745;color:white;padding:8px 20px;border-radius:0 0 8px 8px;z-index:10000;font-weight:bold;display:flex;gap:15px;align-items:center;';
+        banner.innerHTML = '<span>Local Preview</span><button id="refresh-btn" style="background:#fff;color:#28a745;border:none;padding:5px 12px;border-radius:4px;cursor:pointer;font-weight:bold;">Refresh</button>';
+        document.body.appendChild(banner);
 
-        // Make all text elements editable
-        const editableSelectors = 'main h1, main h2, main h3, main p';
-        document.querySelectorAll(editableSelectors).forEach((el, idx) => {
-            el.contentEditable = 'true';
-            el.style.cursor = 'text';
-            el.style.outline = 'none';
-
-            if (!el.id) el.id = `editable-${el.tagName.toLowerCase()}-${idx}`;
-
-            const saved = localStorage.getItem(`index-${el.id}`);
-            if (saved) el.innerHTML = saved;
-
-            el.addEventListener('blur', () => {
-                localStorage.setItem(`index-${el.id}`, el.innerHTML);
-            });
-
-            el.addEventListener('focus', () => {
-                el.style.outline = '2px dashed rgba(255,255,255,0.5)';
-            });
-            el.addEventListener('blur', () => {
-                el.style.outline = 'none';
-            });
+        document.getElementById('refresh-btn').addEventListener('click', () => {
+            location.reload();
         });
-
-        // Make image containers clickable for replacement
-        document.querySelectorAll('.hero-image-container, .cta-image-placeholder').forEach((container, idx) => {
-            container.style.cursor = 'pointer';
-            container.title = 'Click to change image';
-
-            if (!container.id) container.id = `image-container-${idx}`;
-
-            const savedImg = localStorage.getItem(`index-img-${container.id}`);
-            if (savedImg) container.style.backgroundImage = `url('${savedImg}')`;
-
-            const input = document.createElement('input');
-            input.type = 'file';
-            input.accept = 'image/*';
-            input.style.display = 'none';
-            container.appendChild(input);
-
-            container.addEventListener('click', () => input.click());
-
-            input.addEventListener('change', (e) => {
-                const file = e.target.files[0];
-                if (file) {
-                    const reader = new FileReader();
-                    reader.onload = (ev) => {
-                        container.style.backgroundImage = `url('${ev.target.result}')`;
-                        localStorage.setItem(`index-img-${container.id}`, ev.target.result);
-                    };
-                    reader.readAsDataURL(file);
-                }
-            });
-        });
-
-        // Export button - just alerts to commit and deploy
-        document.getElementById('export-btn').addEventListener('click', () => {
-            alert('Your edits are saved in localStorage. To update the live site:\n\n1. Manually update index.html with your changes\n2. Run: git add index.html && git commit -m "Update content" && deploy');
-        });
-
-        console.log('Edit mode enabled - changes saved to localStorage');
     })();
     </script>
 </body>
