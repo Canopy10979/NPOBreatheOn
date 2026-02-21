@@ -13,7 +13,7 @@
     --gradient-start-color: #007bff; /* Default start color for gradients */
     --gradient-end-color: #6f42c1;   /* Default end color for gradients (purple) */
 
-    --header-background-color: #4a4a4a; /* Header solid background - gray */
+    --header-background-color: #4a4a4a; /* Header solid background - fallback */
     --header-gradient-start-color: #007bff; /* Header gradient start color */
     --header-gradient-end-color: #6f42c1;   /* Default end for header gradients */
 
@@ -196,7 +196,7 @@ body.edit-locked .editable-hover:hover {
 
 /* Header and Navigation */
 header {
-    background-color: var(--header-background-color);
+    background: linear-gradient(135deg, #1a7a3d, #2ecc71, #27ae60);
     color: var(--white-text);
     padding: 1rem 0;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
