@@ -1,5 +1,5 @@
-/* Google Fonts - Merriweather for all text */
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&display=swap');
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Roboto+Slab:wght@400;500;700&family=Barlow+Condensed:wght@400;500;600;700&display=swap');
 
 :root {
     --primary-blue: #007bff; /* A vibrant blue, similar to projectcsgirls */
@@ -17,10 +17,11 @@
     --header-gradient-start-color: #007bff; /* Header gradient start color */
     --header-gradient-end-color: #6f42c1;   /* Default end for header gradients */
 
-    --font-family-default-heading: 'Merriweather', serif;
-    --font-family-default-body: 'Merriweather', serif;
-    --font-family-serif: 'Merriweather', serif;
-    --font-family-monospace: 'Merriweather', serif;
+    --font-family-default-heading: 'Montserrat', sans-serif;
+    --font-family-default-body: 'Roboto Slab', serif;
+    --font-family-subheading: 'Barlow Condensed', sans-serif;
+    --font-family-serif: 'Roboto Slab', serif;
+    --font-family-monospace: monospace;
 
     --global-font-family-heading: var(--font-family-default-heading);
     --global-font-family-body: var(--font-family-default-body);
@@ -95,6 +96,9 @@ main {
 
 .dropdown-section summary h2 {
     margin: 0; /* Remove default margin from h2 inside summary */
+    font-family: var(--font-family-subheading);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
 
 .dropdown-content {
@@ -221,7 +225,7 @@ nav {
     font-family: var(--global-font-family-heading);
     font-size: 1.8rem;
     font-weight: 700;
-    font-style: italic;
+    font-style: normal;
     color: var(--primary-blue);
     text-decoration: none;
     text-shadow:
@@ -244,10 +248,13 @@ nav ul li {
 }
 
 nav ul li a {
+    font-family: var(--font-family-subheading);
     color: #ffffff;
     text-decoration: none;
     font-weight: 600;
-    font-size: 1rem;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
     transition: color 0.3s ease;
 }
 
@@ -391,12 +398,14 @@ nav ul li a:hover {
 }
 
 .content-section-new h2 {
-    font-family: var(--global-font-family-heading);
+    font-family: var(--font-family-subheading);
     font-size: 2.5rem;
     font-weight: 700;
     color: var(--dark-gray-text);
     text-align: center;
     margin-bottom: 40px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
 
 /* Our Story */
@@ -483,11 +492,13 @@ nav ul li a:hover {
 }
 
 .cta-card h3 {
-    font-family: var(--global-font-family-heading);
+    font-family: var(--font-family-subheading);
     font-size: 1.8rem;
     font-weight: 600;
     color: var(--primary-blue);
     margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
 
 .cta-card p {
