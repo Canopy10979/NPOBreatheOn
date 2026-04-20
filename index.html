@@ -4,18 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Breathe-On</title>
-    <link rel="icon" type="image/jpeg" href="Shortcut_Icon.jpg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body style="background: linear-gradient(180deg, #2d1b4e 0%, #0f0620 100%); background-attachment: fixed; min-height: 100vh;">
     <header>
         <nav>
             <div class="logo-area">
-                <a href="index.html" class="logo"><img src="Shortcut_Icon.jpg" alt="Breathe-On Logo" style="height: 40px; vertical-align: middle; margin-right: 10px; border-radius: 5px;">Breathe-On</a>
+                <a href="index.html" class="logo"><img src="breathe-on-logo.png" alt="Breathe-On Logo" class="nav-logo"></a>
             </div>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
+                <li><a href="about.html">Hear Our Story</a></li>
                 <li><a href="get-involved.html">Get Involved</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="https://gofund.me/f5e22c11f" class="donate-button" target="_blank" rel="noopener noreferrer">Donate</a></li>
@@ -23,18 +26,32 @@
         </nav>
     </header>
 
+    <div class="margin-symbols margin-symbols-left" aria-hidden="true">
+        <span>&#9671;</span><span>&#9702;</span><span>&#9674;</span><span>&#43;</span><span>&#9702;</span><span>&#9671;</span><span>&#215;</span><span>&#9702;</span><span>&#9674;</span><span>&#9702;</span><span>&#43;</span><span>&#9671;</span><span>&#9702;</span><span>&#215;</span><span>&#9674;</span><span>&#9702;</span><span>&#9671;</span><span>&#43;</span><span>&#9702;</span><span>&#9674;</span><span>&#215;</span><span>&#9702;</span><span>&#9671;</span><span>&#9702;</span><span>&#43;</span><span>&#9674;</span><span>&#9702;</span><span>&#215;</span><span>&#9671;</span><span>&#9702;</span>
+    </div>
+    <div class="margin-symbols margin-symbols-right" aria-hidden="true">
+        <span>&#9702;</span><span>&#9671;</span><span>&#43;</span><span>&#9702;</span><span>&#9674;</span><span>&#215;</span><span>&#9702;</span><span>&#9671;</span><span>&#9702;</span><span>&#9674;</span><span>&#43;</span><span>&#9702;</span><span>&#9671;</span><span>&#215;</span><span>&#9702;</span><span>&#9674;</span><span>&#9702;</span><span>&#9671;</span><span>&#43;</span><span>&#9702;</span><span>&#215;</span><span>&#9674;</span><span>&#9702;</span><span>&#9671;</span><span>&#9702;</span><span>&#43;</span><span>&#9674;</span><span>&#9671;</span><span>&#215;</span><span>&#9702;</span>
+    </div>
     <main>
         <section id="hero-new" class="hero-section" style="background-color: transparent;">
-            <div class="hero-content" style="color: #ffffff;">
-                <h1 style="color: #ffffff;">Breathe-On</h1>
-                <p>An empowering nonprofit aimed to raise awareness, funding, and improve sleepcare systems for victims of OSA and related sleep disorders within rural and underfunded communities.</p>
-                <button class="hero-cta">See Our Impact</button>
-            </div>
-            <div class="hero-image-container" style="background-image: url('https://images.unsplash.com/photo-1576091160550-112173f7f869?w=800&h=600&fit=crop'); background-size: cover; background-position: center;">
+            <div class="hero-border-wrapper">
+                <span class="hero-icon hero-icon-tl">&#9790;</span>
+                <span class="hero-icon hero-icon-tr">&#9733;</span>
+                <span class="hero-icon hero-icon-bl">&#9729;</span>
+                <span class="hero-icon hero-icon-br">&#10024;</span>
+                <span class="hero-icon hero-icon-ml">&#9681;</span>
+                <span class="hero-icon hero-icon-mr">&#9681;</span>
+                <span class="hero-icon hero-icon-tc">&#10024;</span>
+                <span class="hero-icon hero-icon-bc">&#9733;</span>
+                <div class="hero-content" style="color: #ffffff;">
+                    <img src="breathe-on-logo.png" alt="Breathe-On Logo" class="hero-logo">
+                    <p>An empowering nonprofit aimed to raise awareness, funding, and improve sleepcare systems for victims of OSA and related sleep disorders within rural and underfunded communities.</p>
+                    <button class="hero-cta">See Our Impact</button>
+                </div>
             </div>
         </section>
 
-        <section id="our-story" class="content-section-new" style="background: linear-gradient(135deg, rgba(0, 90, 180, 0.9), rgba(0, 150, 255, 0.85)); color: #ffffff;">
+        <section id="our-story" class="content-section-new" style="background: linear-gradient(135deg, rgba(100, 180, 255, 0.85), rgba(170, 215, 255, 0.8)); color: #ffffff;">
             <div class="story-content">
                 <h2 style="color: #ffffff;">Our Story</h2>
                 <p>Founded by high schoolers, Breathe-On is a non-profit dedicated to raising awareness and providing support for children affected by sleep apnea. We believe in harnessing education and community engagement to foster early diagnosis, improve treatment access, and enhance the quality of life for young patients and their families.</p>
@@ -42,29 +59,29 @@
             </div>
         </section>
 
-        <section id="main-calls-to-action" class="content-section-new" style="background: linear-gradient(135deg, rgba(0, 90, 180, 0.9), rgba(0, 150, 255, 0.85));">
+        <section id="main-calls-to-action" class="content-section-new" style="background: linear-gradient(135deg, rgba(100, 180, 255, 0.85), rgba(170, 215, 255, 0.8));">
             <div class="cta-cards-grid">
-                <div class="cta-card" style="background: linear-gradient(135deg, rgba(0, 70, 160, 0.92), rgba(0, 120, 220, 0.88)); color: #ffffff;">
-                    <div class="cta-image-placeholder" style="background-image: url('download.jpg'); background-size: cover; background-position: center;">
+                <div class="cta-card" style="background: linear-gradient(135deg, rgba(70, 150, 230, 0.92), rgba(120, 190, 255, 0.88)); color: #ffffff;">
+                    <div class="cta-image-placeholder" style="background-image: url('https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=600&h=400&fit=crop'); background-size: cover; background-position: center;">
                     </div>
                     <h3 style="color: #ffffff;">About Us</h3>
-                    <p>Learn more about Breathe-On: our mission, our values, and the dedicated team behind our cause.</p>
+                    <p>Obstructive Sleep Apnea affects millions of children worldwide, yet in rural and underfunded communities it often goes undiagnosed for years. Without access to sleep clinics, polysomnography, or even basic screenings, families are left navigating a condition they may not know exists. Breathe-On was built to change that. We are a student-led nonprofit working to close the gap in pediatric OSA care by bringing education, resources, and advocacy directly to the communities that need it most.</p>
                     <a href="about.html" class="cta-button">Learn More →</a>
                 </div>
 
-                <div class="cta-card" style="background: linear-gradient(135deg, rgba(0, 70, 160, 0.92), rgba(0, 120, 220, 0.88)); color: #ffffff;">
+                <div class="cta-card" style="background: linear-gradient(135deg, rgba(70, 150, 230, 0.92), rgba(120, 190, 255, 0.88)); color: #ffffff;">
                     <div class="cta-image-placeholder" style="background-image: url('download (1).jpg'); background-size: cover; background-position: center;">
                     </div>
                     <h3 style="color: #ffffff;">Get Involved</h3>
-                    <p>Want to make a difference? Explore opportunities to volunteer with Breathe-On, start your own chapter, or collaborate with an organization to continue our vital work.</p>
+                    <p>Underfunded schools and clinics lack the staff and training to identify early signs of OSA in children, from chronic snoring to behavioral issues often misdiagnosed as ADHD. Breathe-On empowers volunteers to lead awareness workshops, distribute screening guides, and advocate for sleep health policy in underserved districts. Whether you start a chapter at your school, partner with a local health center, or help organize a community sleep health fair, your involvement directly reaches families who have nowhere else to turn.</p>
                     <a href="get-involved.html" class="cta-button">Get Involved →</a>
                 </div>
 
-                <div class="cta-card" style="background: linear-gradient(135deg, rgba(0, 70, 160, 0.92), rgba(0, 120, 220, 0.88)); color: #ffffff;">
+                <div class="cta-card" style="background: linear-gradient(135deg, rgba(70, 150, 230, 0.92), rgba(120, 190, 255, 0.88)); color: #ffffff;">
                     <div class="cta-image-placeholder" style="background-image: url('download (2).jpg'); background-size: cover; background-position: center;">
                     </div>
                     <h3 style="color: #ffffff;">Support Us</h3>
-                    <p>Help us continue our vital work. Your generous contribution empowers our programs and outreach.</p>
+                    <p>A single CPAP machine can transform a child's life, yet many families in underfunded areas cannot afford one or even access a diagnosis. Your donation funds portable screening kits for rural clinics, educational materials translated into multiple languages, and direct aid programs that connect low-income families with the sleep specialists and equipment they need. Every dollar helps dismantle the barriers that keep OSA untreated in the communities where resources are scarcest.</p>
                     <a href="#" class="cta-button">Donate Now →</a>
                 </div>
             </div>
@@ -91,10 +108,47 @@
                         </svg>
                         <span>Instagram</span>
                     </a>
+                    <a href="https://www.tiktok.com/@breatheon.wa?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="footer-tiktok" aria-label="Follow Breathe-On on TikTok">
+                        <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle; margin-right:8px;">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>TikTok</span>
+                    </a>
+                    <a href="https://youtube.com/@Breathe-On" target="_blank" rel="noopener noreferrer" class="footer-youtube" aria-label="Subscribe to Breathe-On on YouTube">
+                        <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle; margin-right:8px;">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29.94 29.94 0 0 0 1 12a29.94 29.94 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.97A29.94 29.94 0 0 0 23 12a29.94 29.94 0 0 0-.46-5.58z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9.75 15.02l5.25-3.02-5.25-3.02v6.04z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>YouTube</span>
+                    </a>
                 </div>
             </div>
         </div>
     </footer>
+    <!-- AI Chat Widget -->
+    <button class="ai-chat-bubble" id="aiChatBubble" aria-label="Open AI Chat">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </button>
+    <div class="ai-chat-panel" id="aiChatPanel">
+        <div class="ai-chat-header">
+            <span>Breathe-On Assistant</span>
+            <button class="ai-chat-close" id="aiChatClose" aria-label="Close chat">&times;</button>
+        </div>
+        <div class="ai-chat-messages" id="aiChatMessages">
+            <div class="ai-chat-msg bot">Hi there! Where would you like to go? Pick a page below or type your destination.</div>
+        </div>
+        <div class="ai-chat-nav-buttons" id="aiChatNavBtns">
+            <button class="ai-chat-nav-btn" data-page="index.html">Home</button>
+            <button class="ai-chat-nav-btn" data-page="about.html">Our Story</button>
+            <button class="ai-chat-nav-btn" data-page="get-involved.html">Get Involved</button>
+            <button class="ai-chat-nav-btn" data-page="contact.html">Contact</button>
+        </div>
+        <div class="ai-chat-input-area">
+            <input type="text" class="ai-chat-input" id="aiChatInput" placeholder="Type a page name..." autocomplete="off">
+            <button class="ai-chat-send" id="aiChatSend" aria-label="Send">&#9654;</button>
+        </div>
+    </div>
+
     <script src="script.js"></script>
     <script>
     // Local preview toolbar - only shown on localhost
