@@ -13,29 +13,26 @@ document.addEventListener('DOMContentLoaded', () => {
     // Add fade-in class to body on load
     document.body.classList.add('fade-in');
 
-    const navLinks = document.querySelectorAll('nav ul li a');
-    const ctaButtons = document.querySelectorAll('.cta-button');
-
-    const allTransitionLinks = [...navLinks, ...ctaButtons];
-
-    allTransitionLinks.forEach(link => {
-        link.addEventListener('click', (event) => {
-            const targetUrl = link.href;
-
-            // Only apply transition for internal links to different pages
-            if (targetUrl && targetUrl !== '#' && !link.classList.contains('donate-button') && !targetUrl.startsWith('https://gofund') && targetUrl !== window.location.href.split('#')[0]) {
-                event.preventDefault();
-
-                // Reset overlay and trigger slide-in animation
-                overlay.classList.remove('exit');
-                overlay.classList.add('active');
-
-                setTimeout(() => {
-                    window.location.href = targetUrl;
-                }, 200);
-            }
+    function attachNavTransitions() {
+        const navLinks = document.querySelectorAll('nav ul li a');
+        const ctaButtons = document.querySelectorAll('.cta-button');
+        [...navLinks, ...ctaButtons].forEach(link => {
+            if (link.dataset.transitionWired === '1') return;
+            link.dataset.transitionWired = '1';
+            link.addEventListener('click', (event) => {
+                if (document.body.classList.contains('nav-editing')) return;
+                const targetUrl = link.href;
+                if (targetUrl && targetUrl !== '#' && !link.classList.contains('donate-button') && !targetUrl.startsWith('https://gofund') && targetUrl !== window.location.href.split('#')[0]) {
+                    event.preventDefault();
+                    overlay.classList.remove('exit');
+                    overlay.classList.add('active');
+                    setTimeout(() => { window.location.href = targetUrl; }, 200);
+                }
+            });
         });
-    });
+    }
+    window.attachNavTransitions = attachNavTransitions;
+    attachNavTransitions();
 
     // Scroll-triggered animations for CTA cards
     const ctaCards = document.querySelectorAll('.cta-card');
