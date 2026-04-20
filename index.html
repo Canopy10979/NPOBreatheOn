@@ -135,16 +135,41 @@
             <button class="ai-chat-close" id="aiChatClose" aria-label="Close chat">&times;</button>
         </div>
         <div class="ai-chat-messages" id="aiChatMessages">
-            <div class="ai-chat-msg bot">Hi there! Where would you like to go? Pick a page below or type your destination.</div>
+            <div class="ai-chat-msg bot">Hi! I'm the Breathe-On Assistant. I can explain sleep apnea, CPAP therapy, what a sleep study involves, why rural access matters, or help you find a page on our site. Pick a topic below or ask a question.</div>
         </div>
-        <div class="ai-chat-nav-buttons" id="aiChatNavBtns">
-            <button class="ai-chat-nav-btn" data-page="index.html">Home</button>
-            <button class="ai-chat-nav-btn" data-page="about.html">Our Story</button>
-            <button class="ai-chat-nav-btn" data-page="get-involved.html">Get Involved</button>
-            <button class="ai-chat-nav-btn" data-page="contact.html">Contact</button>
+        <div class="ai-chat-suggestions" id="aiChatSuggestions">
+            <div class="ai-chat-chip-group">
+                <div class="ai-chat-group-label">Go to</div>
+                <div class="ai-chat-chips">
+                    <button class="ai-chat-chip nav-chip" data-intent="nav-home">Home</button>
+                    <button class="ai-chat-chip nav-chip" data-intent="nav-story">Our Story</button>
+                    <button class="ai-chat-chip nav-chip" data-intent="nav-involved">Get Involved</button>
+                    <button class="ai-chat-chip nav-chip" data-intent="nav-contact">Contact</button>
+                    <button class="ai-chat-chip nav-chip" data-intent="nav-donate">Donate</button>
+                </div>
+            </div>
+            <div class="ai-chat-chip-group">
+                <div class="ai-chat-group-label">Learn about</div>
+                <div class="ai-chat-chips">
+                    <button class="ai-chat-chip" data-intent="osa-basics">What is sleep apnea?</button>
+                    <button class="ai-chat-chip" data-intent="osa-symptoms">Symptoms of OSA</button>
+                    <button class="ai-chat-chip" data-intent="sleep-study">What's a sleep study?</button>
+                    <button class="ai-chat-chip" data-intent="cpap-basics">How CPAP works</button>
+                    <button class="ai-chat-chip" data-intent="rural-focus">Why rural patients?</button>
+                    <button class="ai-chat-chip" data-intent="stigma">Reducing stigma</button>
+                </div>
+            </div>
+            <div class="ai-chat-chip-group">
+                <div class="ai-chat-group-label">Help out</div>
+                <div class="ai-chat-chips">
+                    <button class="ai-chat-chip" data-intent="how-volunteer">How can I volunteer?</button>
+                    <button class="ai-chat-chip" data-intent="why-donate">Where do donations go?</button>
+                    <button class="ai-chat-chip" data-intent="start-chapter">Start a chapter</button>
+                </div>
+            </div>
         </div>
         <div class="ai-chat-input-area">
-            <input type="text" class="ai-chat-input" id="aiChatInput" placeholder="Type a page name..." autocomplete="off">
+            <input type="text" class="ai-chat-input" id="aiChatInput" placeholder="Ask about OSA, CPAP, donating..." autocomplete="off">
             <button class="ai-chat-send" id="aiChatSend" aria-label="Send">&#9654;</button>
         </div>
     </div>
