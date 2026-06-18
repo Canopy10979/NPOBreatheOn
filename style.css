@@ -11,11 +11,11 @@
     --border-color: #dee2e6;
     --page-background-color: var(--light-gray); /* New global background color variable */
     --gradient-start-color: #007bff; /* Default start color for gradients */
-    --gradient-end-color: #6f42c1;   /* Default end color for gradients (purple) */
+    --gradient-end-color: #0056b3;   /* Default end color for gradients (deep blue) */
 
     --header-background-color: #4a4a4a; /* Header solid background - fallback */
     --header-gradient-start-color: #007bff; /* Header gradient start color */
-    --header-gradient-end-color: #6f42c1;   /* Default end for header gradients */
+    --header-gradient-end-color: #0056b3;   /* Default end for header gradients */
 
     --font-family-default-heading: 'Montserrat', sans-serif;
     --font-family-default-body: 'Roboto Slab', serif;
@@ -266,7 +266,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #c9a8e0;
+    color: #a8c8e8;
 }
 
 .donate-button {
@@ -1041,7 +1041,7 @@ body.fade-in {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(180deg, #2d1b4e 0%, #0f0620 100%);
+    background: linear-gradient(180deg, #0a1628 0%, #050d18 100%);
     z-index: 9999;
     transform: translateY(100%);
     transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
@@ -1144,11 +1144,11 @@ body::after {
     width: 56px;
     height: 56px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #6f42c1, #007bff);
+    background: linear-gradient(135deg, #0056b3, #007bff);
     color: #fff;
     border: none;
     cursor: pointer;
-    box-shadow: 0 4px 16px rgba(111, 66, 193, 0.45);
+    box-shadow: 0 4px 16px rgba(0, 86, 179, 0.45);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1167,7 +1167,7 @@ body::after {
 }
 
 .ai-chat-bubble:hover {
-    box-shadow: 0 6px 24px rgba(111, 66, 193, 0.6);
+    box-shadow: 0 6px 24px rgba(0, 86, 179, 0.6);
     transform: scale(1.08);
 }
 
@@ -1181,8 +1181,8 @@ body::after {
     right: 28px;
     width: 360px;
     max-height: 580px;
-    background: linear-gradient(180deg, #1a0f30 0%, #0f0620 100%);
-    border: 1px solid rgba(111, 66, 193, 0.35);
+    background: linear-gradient(180deg, #0a1628 0%, #050d18 100%);
+    border: 1px solid rgba(0, 86, 179, 0.35);
     border-radius: 16px;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
     z-index: 5001;
@@ -1197,7 +1197,7 @@ body::after {
 
 .ai-chat-header {
     padding: 14px 18px;
-    background: linear-gradient(135deg, rgba(111, 66, 193, 0.3), rgba(0, 123, 255, 0.2));
+    background: linear-gradient(135deg, rgba(0, 86, 179, 0.3), rgba(0, 123, 255, 0.2));
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     display: flex;
     justify-content: space-between;
@@ -1247,8 +1247,8 @@ body::after {
 }
 
 .ai-chat-msg.bot {
-    background: rgba(111, 66, 193, 0.2);
-    color: #e0d4f5;
+    background: rgba(0, 86, 179, 0.2);
+    color: #d0e8ff;
     align-self: flex-start;
     border-bottom-left-radius: 4px;
 }
@@ -1268,9 +1268,9 @@ body::after {
 }
 
 .ai-chat-nav-btn {
-    background: linear-gradient(135deg, rgba(111, 66, 193, 0.35), rgba(0, 123, 255, 0.25));
-    color: #e0d4f5;
-    border: 1px solid rgba(111, 66, 193, 0.3);
+    background: linear-gradient(135deg, rgba(0, 86, 179, 0.35), rgba(0, 123, 255, 0.25));
+    color: #d0e8ff;
+    border: 1px solid rgba(0, 86, 179, 0.3);
     padding: 8px 14px;
     border-radius: 20px;
     cursor: pointer;
@@ -1282,7 +1282,7 @@ body::after {
 }
 
 .ai-chat-nav-btn:hover {
-    background: linear-gradient(135deg, rgba(111, 66, 193, 0.55), rgba(0, 123, 255, 0.4));
+    background: linear-gradient(135deg, rgba(0, 86, 179, 0.55), rgba(0, 123, 255, 0.4));
     transform: translateY(-1px);
 }
 
@@ -1317,9 +1317,9 @@ body::after {
 }
 
 .ai-chat-chip {
-    background: rgba(111, 66, 193, 0.18);
-    color: #e0d4f5;
-    border: 1px solid rgba(111, 66, 193, 0.28);
+    background: rgba(0, 86, 179, 0.18);
+    color: #d0e8ff;
+    border: 1px solid rgba(0, 86, 179, 0.28);
     padding: 6px 11px;
     border-radius: 16px;
     cursor: pointer;
@@ -1331,19 +1331,19 @@ body::after {
 }
 
 .ai-chat-chip:hover {
-    background: rgba(111, 66, 193, 0.4);
+    background: rgba(0, 86, 179, 0.4);
     border-color: rgba(180, 140, 240, 0.5);
     transform: translateY(-1px);
 }
 
 .ai-chat-chip.nav-chip {
-    background: linear-gradient(135deg, rgba(0, 123, 255, 0.28), rgba(111, 66, 193, 0.22));
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.28), rgba(0, 86, 179, 0.22));
     border-color: rgba(0, 123, 255, 0.35);
     color: #d0e8ff;
 }
 
 .ai-chat-chip.nav-chip:hover {
-    background: linear-gradient(135deg, rgba(0, 123, 255, 0.5), rgba(111, 66, 193, 0.4));
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.5), rgba(0, 86, 179, 0.4));
 }
 
 .ai-chat-followups {
@@ -1402,7 +1402,7 @@ body::after {
 }
 
 .ai-chat-send {
-    background: linear-gradient(135deg, #6f42c1, #007bff);
+    background: linear-gradient(135deg, #0056b3, #007bff);
     border: none;
     color: #fff;
     width: 36px;
@@ -1417,7 +1417,7 @@ body::after {
 }
 
 .ai-chat-send:hover {
-    box-shadow: 0 2px 12px rgba(111, 66, 193, 0.5);
+    box-shadow: 0 2px 12px rgba(0, 86, 179, 0.5);
 }
 
 /* TikTok Footer Button */
@@ -1569,7 +1569,7 @@ nav ul li.has-dropdown:focus-within .nav-dropdown {
 
 .nav-dropdown li a:hover {
     background: rgba(255, 255, 255, 0.08);
-    color: #c9a8e0;
+    color: #a8c8e8;
 }
 
 /* Editor mode UI (only active with ?edit=1) */
@@ -1744,4 +1744,54 @@ body.nav-editing nav ul li.has-dropdown .nav-dropdown {
 
 .nav-editor-modal-actions button:hover {
     background: #3a3a3a;
+}
+
+/* Impact section (revealed by "See Our Impact") */
+.impact-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.impact-content p {
+    font-family: var(--global-font-family-body);
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin: 0 auto 40px;
+    max-width: 720px;
+}
+
+.impact-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.impact-photo {
+    margin: 0;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.impact-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.impact-photo:hover img {
+    transform: scale(1.06);
+}
+
+@media (max-width: 600px) {
+    .impact-gallery {
+        gap: 12px;
+    }
 }

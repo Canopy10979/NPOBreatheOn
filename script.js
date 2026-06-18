@@ -58,13 +58,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Hero CTA button - scroll to cards section
+    // Hero CTA button - reveal impact section and scroll to it
     const heroCta = document.querySelector('.hero-cta');
     if (heroCta) {
         heroCta.addEventListener('click', () => {
-            const ctaSection = document.getElementById('main-calls-to-action');
-            if (ctaSection) {
-                ctaSection.scrollIntoView({ behavior: 'smooth' });
+            const impactSection = document.getElementById('impact-section');
+            if (impactSection) {
+                impactSection.hidden = false;
+                // Wait a frame so the now-visible section can be scrolled into view
+                requestAnimationFrame(() => {
+                    impactSection.scrollIntoView({ behavior: 'smooth' });
+                });
             }
         });
     }
