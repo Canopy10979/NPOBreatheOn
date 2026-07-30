@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        NREM     0.8590    0.6391    0.7329     18460
+         REM     0.4195    0.6210    0.5008      5884
+        Wake     0.3391    0.6044    0.4344      2429
+
+    accuracy                         0.6320     26773
+   macro avg     0.5392    0.6215    0.5560     26773
+weighted avg     0.7153    0.6320    0.6548     26773

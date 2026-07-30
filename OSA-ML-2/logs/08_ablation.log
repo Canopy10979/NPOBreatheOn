@@ -1,0 +1,37 @@
+A_sleep  all features         nf= 38  best=RandomForest         bal_acc=0.7360 auc=0.8865 (10s)
+A_sleep  no elapsed-time      nf= 36  best=LogisticRegression   bal_acc=0.7560 auc=0.8257 (9s)
+A_sleep  motion only          nf= 23  best=LogisticRegression   bal_acc=0.7715 auc=0.8379 (6s)
+A_sleep  heart rate only      nf= 13  best=LogisticRegression   bal_acc=0.5822 auc=0.5841 (5s)
+A_sleep  elapsed-time ONLY    nf=  2  best=RandomForest         bal_acc=0.6588 auc=0.6872 (10s)
+B_sleep  all features         nf=146  best=RandomForest         bal_acc=0.8435 auc=0.9325 (51s)
+B_sleep  no elapsed-time      nf=144  best=RandomForest         bal_acc=0.8272 auc=0.9238 (33s)
+B_sleep  respiration only     nf= 64  best=LogisticRegression   bal_acc=0.8086 auc=0.8807 (18s)
+B_sleep  movement only        nf= 40  best=RandomForest         bal_acc=0.8237 auc=0.9127 (14s)
+B_sleep  cardiac only         nf= 12  best=RandomForest         bal_acc=0.8135 auc=0.8913 (7s)
+B_sleep  elapsed-time ONLY    nf=  2  best=RandomForest         bal_acc=0.5749 auc=0.5822 (4s)
+
+   task       feature_set  n_features              model  accuracy  balanced_accuracy  kappa  f1_macro    auc                          cv
+A_sleep      all features          38 LogisticRegression    0.8252             0.7351 0.3074    0.6457 0.8087 GroupKFold(5), subject-wise
+A_sleep      all features          38       RandomForest    0.9290             0.7360 0.5229    0.7611 0.8865 GroupKFold(5), subject-wise
+A_sleep   no elapsed-time          36 LogisticRegression    0.8208             0.7560 0.3203    0.6505 0.8257 GroupKFold(5), subject-wise
+A_sleep   no elapsed-time          36       RandomForest    0.9166             0.7084 0.4518    0.7257 0.8603 GroupKFold(5), subject-wise
+A_sleep       motion only          23 LogisticRegression    0.8335             0.7715 0.3498    0.6669 0.8379 GroupKFold(5), subject-wise
+A_sleep       motion only          23       RandomForest    0.9013             0.7399 0.4451    0.7223 0.8553 GroupKFold(5), subject-wise
+A_sleep   heart rate only          13 LogisticRegression    0.7188             0.5822 0.0880    0.5201 0.5841 GroupKFold(5), subject-wise
+A_sleep   heart rate only          13       RandomForest    0.8822             0.5661 0.1563    0.5767 0.6417 GroupKFold(5), subject-wise
+A_sleep elapsed-time ONLY           2 LogisticRegression    0.5490             0.5626 0.0438    0.4383 0.5674 GroupKFold(5), subject-wise
+A_sleep elapsed-time ONLY           2       RandomForest    0.8701             0.6588 0.2875    0.6433 0.6872 GroupKFold(5), subject-wise
+B_sleep      all features         146 LogisticRegression    0.8324             0.8145 0.5711    0.7843 0.8863 GroupKFold(5), subject-wise
+B_sleep      all features         146       RandomForest    0.8891             0.8435 0.6872    0.8436 0.9325 GroupKFold(5), subject-wise
+B_sleep   no elapsed-time         144 LogisticRegression    0.8326             0.8148 0.5716    0.7846 0.8892 GroupKFold(5), subject-wise
+B_sleep   no elapsed-time         144       RandomForest    0.8783             0.8272 0.6560    0.8280 0.9238 GroupKFold(5), subject-wise
+B_sleep  respiration only          64 LogisticRegression    0.8365             0.8086 0.5724    0.7855 0.8807 GroupKFold(5), subject-wise
+B_sleep  respiration only          64       RandomForest    0.8708             0.8066 0.6274    0.8136 0.9065 GroupKFold(5), subject-wise
+B_sleep     movement only          40 LogisticRegression    0.8364             0.8033 0.5682    0.7835 0.8743 GroupKFold(5), subject-wise
+B_sleep     movement only          40       RandomForest    0.8672             0.8237 0.6336    0.8167 0.9127 GroupKFold(5), subject-wise
+B_sleep      cardiac only          12 LogisticRegression    0.8195             0.7762 0.5205    0.7597 0.8440 GroupKFold(5), subject-wise
+B_sleep      cardiac only          12       RandomForest    0.8538             0.8135 0.6033    0.8015 0.8913 GroupKFold(5), subject-wise
+B_sleep elapsed-time ONLY           2 LogisticRegression    0.5236             0.5570 0.0783    0.4949 0.5730 GroupKFold(5), subject-wise
+B_sleep elapsed-time ONLY           2       RandomForest    0.6819             0.5749 0.1431    0.5710 0.5822 GroupKFold(5), subject-wise
+
+wrote C:\Users\rishi\NPO Finalized\NPOBreatheOn\OSA-ML-2\results\06_ablation.csv

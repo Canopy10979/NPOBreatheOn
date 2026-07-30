@@ -1,0 +1,14 @@
+# Extracted source archives (3.8 GB) -- regenerate with scripts/00_extract.py
+raw/
+
+# Large derived feature matrices (108 MB) -- regenerate with:
+#   scripts/03_features_apple.py  and  scripts/04_features_radar.py
+structured/apple_epoch_features.csv
+structured/radar_epoch_features.csv
+
+# The small subject-level clinical table IS tracked (structured/radar_subject_features.csv)
+
+models/
+__pycache__/
+*.pyc
+*.err

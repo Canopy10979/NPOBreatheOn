@@ -1,0 +1,12 @@
+task,model,variable,spearman_r,p
+A_sleep,RandomForest,wake_frac,-0.14717741935483872,0.42947443587998696
+A_sleep,RandomForest,fragmentation,-0.2701612903225806,0.14159637281783477
+B_sleep,HistGradientBoosting,wake_frac,0.19024926686217006,0.2969677099904972
+B_sleep,HistGradientBoosting,fragmentation,-0.30461876832844575,0.09004097892081979
+B_sleep,HistGradientBoosting,Age,0.21389915949421476,0.23978617547046985
+B_sleep,HistGradientBoosting,AHI,0.09599863507139111,0.6012148513484707
+B_sleep,HistGradientBoosting,BMI,0.22022556636932084,0.2258351710222198
+B_sleep,HistGradientBoosting,sleep_eff,-0.11570552238055076,0.5282943493024499
+B_sleep,HistGradientBoosting,lmi,0.15105408136488915,0.4092324521019829
+B_sleep,HistGradientBoosting,insomniac,0.0818716950167146,0.6559880173752533
+B_sleep,HistGradientBoosting,sex_M,-0.32858296428509093,0.06633502802606416

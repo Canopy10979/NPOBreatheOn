@@ -1,0 +1,27 @@
+﻿Dataset A features: 38
+Dataset B features: 146
+
+========================================================================
+TASK A_sleep: target=sleep  X=(26773, 38)  subjects=31  classes=[0, 1]
+  LogisticRegression     acc=0.8374 bal_acc=0.7679 kappa=0.3522 f1m=0.6688 auc=0.8311  (4s)
+  RandomForest           acc=0.9286 bal_acc=0.7397 kappa=0.5255 f1m=0.7625 auc=0.9005  (102s)
+  HistGradientBoosting   acc=0.9200 bal_acc=0.7568 kappa=0.5142 f1m=0.7571 auc=0.8923  (135s)
+  top features: t_frac, t_hours, mo_act_delta, mo_x_std, mo_act_ctx20, mo_y_std, mo_act_z, enmo_ctx20
+
+========================================================================
+TASK A_3: target=stage3  X=(26773, 38)  subjects=31  classes=['NREM', 'REM', 'Wake']
+  LogisticRegression     acc=0.6320 bal_acc=0.6215 kappa=0.3430 f1m=0.5560 auc=0.7753  (10s)
+  RandomForest           acc=0.7296 bal_acc=0.6167 kappa=0.4057 f1m=0.6253 auc=0.8176  (112s)
+  HistGradientBoosting   acc=0.7125 bal_acc=0.6030 kappa=0.3694 f1m=0.6095 auc=0.7995  (199s)
+  top features: t_frac, t_hours, hr_z_ctx10, mo_act_ctx20, mo_act_delta, hr_z_ctx20, enmo_ctx20, mo_x_std
+
+========================================================================
+TASK B_sleep: target=sleep  X=(33964, 146)  subjects=32  classes=[0, 1]
+  LogisticRegression     acc=0.8428 bal_acc=0.8217 kappa=0.5922 f1m=0.7952 auc=0.8895  (56s)
+  RandomForest           acc=0.8884 bal_acc=0.8426 kappa=0.6853 f1m=0.8426 auc=0.9357  (403s)
+  HistGradientBoosting   acc=0.8912 bal_acc=0.8573 kappa=0.6998 f1m=0.8498 auc=0.9336  (699s)
+  top features: td_act_mean_delta, bp_mov_mean_delta, bp_vlf_mean, td_range_max, rel_card_mean_delta, bp_vlf_max, td_range_mean, t_hours
+
+========================================================================
+TASK B_3: target=stage3  X=(33964, 146)  subjects=32  classes=['NREM', 'REM', 'Wake']
+  LogisticRegression     acc=0.6261 bal_acc=0.6484 kappa=0.4088 f1m=0.6095 auc=0.8075  (138s)

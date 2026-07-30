@@ -1,0 +1,126 @@
+========================================================================
+DATASET A (Apple Watch)  shape: (26773, 45)
+subjects: 31  epochs/subject: 864
+
+stage5:
+ stage5
+N2      12954
+REM      5884
+N3       3685
+Wake     2429
+N1       1821
+
+sleep balance: 0.909  (majority-class baseline)
+stage3:
+ stage3
+NREM    0.689501
+REM     0.219774
+Wake    0.090726
+
+inf cells: 0
+top NaN fractions:
+ mo_enmo_mean    0.045494
+mo_enmo_max     0.045494
+mo_mag_std      0.045494
+mo_act_sum      0.045494
+mo_act_max      0.045494
+mo_x_std        0.045494
+mo_y_std        0.045494
+mo_z_std        0.045494
+
+-- physiological sanity: mean feature by stage (Dataset A) --
+        mo_act_log   hr_z  mo_enmo_mean  hr_absdiff_mean  mo_still_frac
+stage5                                                                 
+N1           1.290  0.287         0.002            1.967          0.978
+N2           1.125 -0.124         0.001            0.912          0.994
+N3           1.117  0.157         0.001            0.596          0.995
+REM          1.129  0.523         0.001            1.325          0.989
+Wake         1.635  0.715         0.006            1.835          0.899
+
+========================================================================
+DATASET B (bioradar)  epoch shape: (33964, 153)
+subjects: 32
+
+stage5:
+ stage5
+N2      12362
+Wake     7828
+REM      6254
+N3       5914
+N1       1606
+sleep balance: 0.770
+inf cells: 0  NaN cells: 0
+
+-- physiological sanity: mean feature by stage (Dataset B) --
+        td_act_mean  rel_resp_best  resp_env_cv_best  resp_peak_hz_best  bp_mov_mean  spec_entropy_mean  rel_card_mean
+stage5                                                                                                                
+N1           4.1095         0.7230            0.9912             0.2399       8.1073             0.4005         0.0390
+N2           4.0708         0.7857            0.9690             0.2478       8.0581             0.4088         0.0404
+N3           4.0650         0.7928            0.9491             0.2551       8.0395             0.4048         0.0404
+REM          4.0746         0.7793            0.9674             0.2572       8.0542             0.4053         0.0388
+Wake         4.2940         0.6542            1.0641             0.2094       8.6860             0.4276         0.0791
+
+========================================================================
+DATASET B subject table shape: (32, 594)
+subject Sex  Age  AHI  BMI  sleep_eff    lmi  insomniac
+  sbj01   M   55  4.9 48.0       75.7   8.90          0
+  sbj02   M   24  0.1 24.2       86.1   7.40          0
+  sbj03   F   59  2.9 32.4       82.7  27.50          0
+  sbj04   F   64  0.2 31.2       60.9  18.90          1
+  sbj05   F   64  4.2 28.3       78.9   7.60          0
+  sbj06   F   55  0.4 24.9       54.6   9.10          0
+  sbj07   M   46  2.6 24.5       88.2   5.60          0
+  sbj08   M   64  2.9 25.1       75.0  52.30          0
+  sbj09   M   29  4.6 25.2       94.5  31.30          0
+  sbj10   M   43  3.2 30.3       84.8  15.90          0
+  sbj11   F   65  4.1 32.3       53.4  24.90          0
+  sbj12   F   24  3.6 26.9       88.8  25.44          0
+  sbj13   F   67  3.8 31.6       64.5  33.20          0
+  sbj14   F   44  0.0 22.3       82.3   3.30          0
+  sbj15   F   29  2.6 24.8       94.4  19.90          0
+  sbj16   F   61  2.3 30.1       78.3  21.70          0
+  sbj17   F   24  0.5 21.8       87.6  20.22          0
+  sbj18   F   61  2.3 30.1       78.3  21.70          0
+  sbj19   M   24  0.9 20.1       93.5   6.20          0
+  sbj20   F   53  3.8 30.1       91.7   4.07          0
+  sbj21   F   52  2.6 22.7       74.2  47.90          0
+  sbj22   M   40  0.4 27.8       55.7   2.63          0
+  sbj23   F   27  2.6 17.0       85.9   9.10          0
+  sbj24   M   31  2.5 27.8       93.2   3.50          0
+  sbj25   M   39  4.9 21.5       85.1  14.10          0
+  sbj26   F   48  1.8 22.8       74.1   7.92          0
+  sbj27   F   48  1.3 35.3       87.4   6.00          1
+  sbj28   F   22  1.8 17.7       93.5   3.29          0
+  sbj29   F   22  1.9 32.9       70.5   4.20          1
+  sbj30   F   54  3.1 26.5       78.3  34.80          0
+  sbj31   M   51  3.0 27.7       64.7 121.37          0
+  sbj32   M   26  2.1 22.6       75.4  10.50          1
+
+AHI: min 0.00 max 4.90 mean 2.43
+AHI>=5 (OSA): 0 / 32
+AHI>=15 (mod): 0 / 32
+insomniac: {0: 28, 1: 4}
+sex: {'F': 20, 'M': 12}
+BMI>=30 (obese): 11 / 32
+
+*** VIABILITY VERDICT ***
+Dataset B contains NO clinical OSA cases (all AHI < 5). A subject-level
+OSA classifier is therefore NOT identifiable from this cohort. Usable
+subject-level targets: AHI as a continuous (sub-clinical) score, insomnia
+label, and BMI/obesity. Epoch-level sleep staging remains fully viable.
+
+-- subject-level clinical correlations (Spearman) --
+                   Age   AHI   BMI  sleep_eff   lmi  insomniac  sex_M  frac_Wake  frac_N1  frac_N2  frac_N3  frac_REM  stage_trans_rate
+Age               1.00  0.31  0.54      -0.57  0.42      -0.11  -0.25       0.57     0.06    -0.34    -0.24     -0.42              0.18
+AHI               0.31  1.00  0.29       0.08  0.45      -0.33   0.14      -0.06     0.07     0.18    -0.22     -0.01             -0.03
+BMI               0.54  0.29  1.00      -0.35  0.13       0.29  -0.14       0.46    -0.04    -0.29    -0.30     -0.23              0.06
+sleep_eff        -0.57  0.08 -0.35       1.00 -0.25      -0.22   0.14      -0.93    -0.29     0.76     0.40      0.60             -0.32
+lmi               0.42  0.45  0.13      -0.25  1.00      -0.17  -0.09       0.18    -0.01    -0.14    -0.11     -0.06             -0.14
+insomniac        -0.11 -0.33  0.29      -0.22 -0.17       1.00  -0.10       0.20     0.10    -0.37    -0.10     -0.04              0.27
+sex_M            -0.25  0.14 -0.14       0.14 -0.09      -0.10   1.00      -0.01     0.50     0.07    -0.24     -0.13              0.37
+frac_Wake         0.57 -0.06  0.46      -0.93  0.18       0.20  -0.01       1.00     0.23    -0.71    -0.54     -0.62              0.29
+frac_N1           0.06  0.07 -0.04      -0.29 -0.01       0.10   0.50       0.23     1.00    -0.29    -0.18     -0.33              0.71
+frac_N2          -0.34  0.18 -0.29       0.76 -0.14      -0.37   0.07      -0.71    -0.29     1.00     0.18      0.23             -0.21
+frac_N3          -0.24 -0.22 -0.30       0.40 -0.11      -0.10  -0.24      -0.54    -0.18     0.18     1.00      0.13             -0.39
+frac_REM         -0.42 -0.01 -0.23       0.60 -0.06      -0.04  -0.13      -0.62    -0.33     0.23     0.13      1.00             -0.39
+stage_trans_rate  0.18 -0.03  0.06      -0.32 -0.14       0.27   0.37       0.29     0.71    -0.21    -0.39     -0.39              1.00

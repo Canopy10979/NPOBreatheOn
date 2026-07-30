@@ -1,0 +1,5 @@
+dataset,scheme,kappa,bal_acc
+Apple Watch,random 5-fold (LEAKY),0.40829805976448486,0.8072743232820312
+Apple Watch,subject-wise 5-fold,0.3073507085183901,0.7350629974753252
+Bioradar,random 5-fold (LEAKY),0.6806022945486112,0.8647996998992261
+Bioradar,subject-wise 5-fold,0.5706393148283961,0.8144004596686113

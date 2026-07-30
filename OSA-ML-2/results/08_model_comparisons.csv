@@ -1,0 +1,13 @@
+task,model_a,model_b,mean_kappa_diff,wilcoxon_p,significant
+A_sleep,LogisticRegression,RandomForest,-0.1353451020588865,0.0001450907438993454,True
+A_sleep,LogisticRegression,HistGradientBoosting,-0.11582932177739373,0.0004954077303409576,True
+A_sleep,RandomForest,HistGradientBoosting,0.019515780281492718,0.18865238688886166,False
+A_3,LogisticRegression,RandomForest,-0.04986978523141506,0.13531039096415043,False
+A_3,LogisticRegression,HistGradientBoosting,-0.01295054819940023,0.9768865816295147,False
+A_3,RandomForest,HistGradientBoosting,0.03691923703201482,0.005818215198814869,True
+B_sleep,LogisticRegression,RandomForest,-0.10455554652734547,2.0042061805725098e-06,True
+B_sleep,LogisticRegression,HistGradientBoosting,-0.1104115659321479,4.021450877189636e-06,True
+B_sleep,RandomForest,HistGradientBoosting,-0.005856019404802432,0.4429181278683245,False
+B_3,LogisticRegression,RandomForest,-0.05559560656870057,0.004710245877504349,True
+B_3,LogisticRegression,HistGradientBoosting,-0.045469133513738644,0.011802620720118284,True
+B_3,RandomForest,HistGradientBoosting,0.010126473054961928,0.35953784734010696,False
