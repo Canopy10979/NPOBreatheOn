@@ -4,7 +4,7 @@
 This is a static website. Open index.html in a browser, or serve the repository directory with a local static HTTP server. The public comparison lives at screening.html#demo.
 
 ## Design
-A research-first hero routes directly to the comparison. A chart draws actual results of the stored L2 model on synthetic feature perturbations. Scroll reveals, progress bar, restrained photo parallax, accessible carousel controls, and reduced-motion support are included. Existing founder and community photographs are reused. External published patient stories are linked and never represented as Breathe-On testimonials.
+A research-first hero routes directly to the comparison. A scrubber explores the stored L2 model on synthetic feature perturbations. The animated lung artwork is independent of the model. Geist is self-hosted under the SIL Open Font License (Geist-LICENSE.txt). Scroll reveals, progress bar, restrained photo parallax, accessible carousel controls, and reduced-motion support are included. Existing founder and community photographs are reused. External published patient stories are linked and never represented as Breathe-On testimonials.
 
 Reference patterns (not copies): Anthropic's research-first information hierarchy, Resend's interactive product presentation, and Hello Heart's human-centered health storytelling. The 2026 Exploding Topics San Francisco list uses search interest as a growth proxy; Inc.'s regional ranking provides a supplementary revenue-growth context. No definitive top-20 revenue comparison is asserted.
 
